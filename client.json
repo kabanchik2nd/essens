@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "PoSuiCN",
+    "type": "Fabric",
+    "status": "Stable",
+    "title": "PoSuiCN",
+    "description": "1.21.4",
+    "folder": ".PoSuiCN", 
+    "downloadUrl": "ССЫЛКА_НА_ПРЯМОЕ_СКАЧИВАНИЕ_ZIP_АРХИВА",
+    "exePath": "Legacy Launcher Stable.exe"
+  }
+]
